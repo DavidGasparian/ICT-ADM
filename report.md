@@ -10,26 +10,7 @@
 
 ## Часть 1. Поднимем репликацию
 
-В этой части была создана структура всего проекта и написан докер компоуз.
-
-Структура:
-
-lab4/
-├── docker-compose.yml
-├── primary/
-│   └── init-primary.sh
-├── replica/
-│   └── init-replica.sh
-├── app/
-│   ├── Dockerfile
-│   ├── package.json
-│   └── server.js
-├── monitoring/
-│   ├── prometheus.yml
-│   └── docker-compose.monitoring.yml
-└── report.md
-
-В докеркомпоузе прописали два сервиса для Postgres (pg-primary, pg-standby)
+В этой части была создана структура всего проекта и написан докер компоуз. В докеркомпоузе прописали два сервиса для Postgres (pg-primary, pg-standby)
 
 ![Сервисы постгрес](screenshots/Pg_services.png)
 

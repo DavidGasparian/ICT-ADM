@@ -1,0 +1,80 @@
+{"index":{}}
+{"timestamp":"2026-11-24T14:29:43Z","level":"INFO","service":"auth-service","message":"user session refreshed","trace_id":"trace-0001"}
+{"index":{}}
+{"timestamp":"2026-11-24T14:59:43Z","level":"INFO","service":"orders-service","message":"database query completed","trace_id":"trace-0002"}
+{"index":{}}
+{"timestamp":"2026-11-24T15:29:43Z","level":"WARN","service":"payments-service","message":"slow downstream response detected","trace_id":"trace-0003"}
+{"index":{}}
+{"timestamp":"2026-11-24T15:59:43Z","level":"ERROR","service":"inventory-service","message":"database timeout while processing request","trace_id":"trace-0004"}
+{"index":{}}
+{"timestamp":"2026-11-24T16:29:43Z","level":"INFO","service":"api-gateway","message":"payment provider rejected request","trace_id":"trace-0005"}
+{"index":{}}
+{"timestamp":"2026-11-24T16:59:43Z","level":"INFO","service":"auth-service","message":"inventory cache miss","trace_id":"trace-0006"}
+{"index":{}}
+{"timestamp":"2026-11-24T17:29:43Z","level":"INFO","service":"orders-service","message":"retrying message delivery","trace_id":"trace-0007"}
+{"index":{}}
+{"timestamp":"2026-11-24T17:59:43Z","level":"WARN","service":"payments-service","message":"request completed successfully","trace_id":"trace-0008"}
+{"index":{}}
+{"timestamp":"2026-11-24T18:29:43Z","level":"ERROR","service":"inventory-service","message":"user session refreshed","trace_id":"trace-0009"}
+{"index":{}}
+{"timestamp":"2026-11-24T18:59:43Z","level":"INFO","service":"api-gateway","message":"database query completed","trace_id":"trace-0010"}
+{"index":{}}
+{"timestamp":"2026-11-24T19:29:43Z","level":"INFO","service":"auth-service","message":"slow downstream response detected","trace_id":"trace-0011"}
+{"index":{}}
+{"timestamp":"2026-11-24T19:59:43Z","level":"INFO","service":"orders-service","message":"database timeout while processing request","trace_id":"trace-0012"}
+{"index":{}}
+{"timestamp":"2026-11-24T20:29:43Z","level":"WARN","service":"payments-service","message":"payment provider rejected request","trace_id":"trace-0013"}
+{"index":{}}
+{"timestamp":"2026-11-24T20:59:43Z","level":"ERROR","service":"inventory-service","message":"inventory cache miss","trace_id":"trace-0014"}
+{"index":{}}
+{"timestamp":"2026-11-24T21:29:43Z","level":"INFO","service":"api-gateway","message":"retrying message delivery","trace_id":"trace-0015"}
+{"index":{}}
+{"timestamp":"2026-11-24T21:59:43Z","level":"INFO","service":"auth-service","message":"request completed successfully","trace_id":"trace-0016"}
+{"index":{}}
+{"timestamp":"2026-11-24T22:29:43Z","level":"INFO","service":"orders-service","message":"user session refreshed","trace_id":"trace-0017"}
+{"index":{}}
+{"timestamp":"2026-11-24T22:59:43Z","level":"WARN","service":"payments-service","message":"database query completed","trace_id":"trace-0018"}
+{"index":{}}
+{"timestamp":"2026-11-24T23:29:43Z","level":"ERROR","service":"inventory-service","message":"slow downstream response detected","trace_id":"trace-0019"}
+{"index":{}}
+{"timestamp":"2026-11-24T23:59:43Z","level":"INFO","service":"api-gateway","message":"database timeout while processing request","trace_id":"trace-0020"}
+{"index":{}}
+{"timestamp":"2026-11-25T00:29:43Z","level":"INFO","service":"auth-service","message":"payment provider rejected request","trace_id":"trace-0021"}
+{"index":{}}
+{"timestamp":"2026-11-25T00:59:43Z","level":"INFO","service":"orders-service","message":"inventory cache miss","trace_id":"trace-0022"}
+{"index":{}}
+{"timestamp":"2026-11-25T01:29:43Z","level":"WARN","service":"payments-service","message":"retrying message delivery","trace_id":"trace-0023"}
+{"index":{}}
+{"timestamp":"2026-11-25T01:59:43Z","level":"ERROR","service":"inventory-service","message":"request completed successfully","trace_id":"trace-0024"}
+{"index":{}}
+{"timestamp":"2026-11-25T02:29:43Z","level":"INFO","service":"api-gateway","message":"user session refreshed","trace_id":"trace-0025"}
+{"index":{}}
+{"timestamp":"2026-11-25T02:59:43Z","level":"INFO","service":"auth-service","message":"database query completed","trace_id":"trace-0026"}
+{"index":{}}
+{"timestamp":"2026-11-25T03:29:43Z","level":"INFO","service":"orders-service","message":"slow downstream response detected","trace_id":"trace-0027"}
+{"index":{}}
+{"timestamp":"2026-11-25T03:59:43Z","level":"WARN","service":"payments-service","message":"database timeout while processing request","trace_id":"trace-0028"}
+{"index":{}}
+{"timestamp":"2026-11-25T04:29:43Z","level":"ERROR","service":"inventory-service","message":"payment provider rejected request","trace_id":"trace-0029"}
+{"index":{}}
+{"timestamp":"2026-11-25T04:59:43Z","level":"INFO","service":"api-gateway","message":"inventory cache miss","trace_id":"trace-0030"}
+{"index":{}}
+{"timestamp":"2026-11-25T05:29:43Z","level":"INFO","service":"auth-service","message":"retrying message delivery","trace_id":"trace-0031"}
+{"index":{}}
+{"timestamp":"2026-11-25T05:59:43Z","level":"INFO","service":"orders-service","message":"request completed successfully","trace_id":"trace-0032"}
+{"index":{}}
+{"timestamp":"2026-11-25T06:29:43Z","level":"WARN","service":"payments-service","message":"user session refreshed","trace_id":"trace-0033"}
+{"index":{}}
+{"timestamp":"2026-11-25T06:59:43Z","level":"ERROR","service":"inventory-service","message":"database query completed","trace_id":"trace-0034"}
+{"index":{}}
+{"timestamp":"2026-11-25T07:29:43Z","level":"INFO","service":"api-gateway","message":"slow downstream response detected","trace_id":"trace-0035"}
+{"index":{}}
+{"timestamp":"2026-11-25T07:59:43Z","level":"INFO","service":"auth-service","message":"database timeout while processing request","trace_id":"trace-0036"}
+{"index":{}}
+{"timestamp":"2026-11-25T08:29:43Z","level":"INFO","service":"orders-service","message":"payment provider rejected request","trace_id":"trace-0037"}
+{"index":{}}
+{"timestamp":"2026-11-25T08:59:43Z","level":"WARN","service":"payments-service","message":"inventory cache miss","trace_id":"trace-0038"}
+{"index":{}}
+{"timestamp":"2026-11-25T09:29:43Z","level":"ERROR","service":"inventory-service","message":"retrying message delivery","trace_id":"trace-0039"}
+{"index":{}}
+{"timestamp":"2026-11-25T09:59:43Z","level":"INFO","service":"api-gateway","message":"request completed successfully","trace_id":"trace-0040"}

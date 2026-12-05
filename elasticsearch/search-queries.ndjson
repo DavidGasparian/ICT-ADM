@@ -1,0 +1,11 @@
+GET app-logs/_search
+{"query":{"match":{"message":"database timeout"}}}
+
+GET app-logs/_search
+{"query":{"bool":{"filter":[{"term":{"level":"ERROR"}},{"range":{"timestamp":{"gte":"now-7d","lte":"now"}}}]}}}
+
+GET app-logs/_search
+{"query":{"term":{"trace_id":"trace-0007"}}}
+
+GET app-logs/_search
+{"size":0,"aggs":{"logs_by_level":{"terms":{"field":"level"}}}}
